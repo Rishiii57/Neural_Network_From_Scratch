@@ -63,10 +63,8 @@ This process is repeated for multiple epochs until convergence.
 
 ## How to Run
 
-```bash
 pip install -r requirements.txt
-python examples/test_xor.py
-
+Finally, run the ipynb file
 ---
 
 ## Author
