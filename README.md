@@ -63,8 +63,8 @@ This process is repeated for multiple epochs until convergence.
 
 ## How to Run
 
-pip install -r requirements.txt
-Finally, run the ipynb file
+- pip install -r requirements.txt
+- Finally, run the ipynb file
 ---
 
 ## Author
